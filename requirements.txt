@@ -1,0 +1,15 @@
+tensorflow>=2.12
+tensorflow-datasets
+keras>=3.0
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+nltk
+transformers
+datasets
+evaluate
+accelerate
+sentencepiece
+tqdm
